@@ -128,7 +128,7 @@ checksum = "c08606f8c3cbf4ce6ec8e28fb0014a2c086708fe954eaa885384a6165172e7e8"
 [[package]]
 name = "av1_parser"
 version = "0.1.0"
-source = "git+https://github.com/sven-pke/av1_parser?tag=v0.1.0#42033a2d5645bf7edb55ed9d36c191fee8ffedca"
+source = "git+https://github.com/letigre2389/av1_parser?tag=v0.1.0#42033a2d5645bf7edb55ed9d36c191fee8ffedca"
 dependencies = [
  "anyhow",
  "bitvec_helpers",
