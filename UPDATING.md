@@ -32,7 +32,11 @@ If upstream merges the AV1 PR, `av1` is no longer needed: build from `main`.
 
 ## Building for the Tdarr node (Linux, static)
 
+Once: `apt install rustup musl-tools && rustup default stable && rustup target add x86_64-unknown-linux-musl`.
+`--no-default-features --features internal-font` is what upstream's release build uses: the default `system-font`
+needs fontconfig through pkg-config, which fails for the musl target.
+
 ```sh
-cargo build --release --target x86_64-unknown-linux-musl
+cargo build --release --target x86_64-unknown-linux-musl --no-default-features --features internal-font
 install -m 755 target/x86_64-unknown-linux-musl/release/hdr10plus_tool /opt/tdarr-scripts/
 ```
